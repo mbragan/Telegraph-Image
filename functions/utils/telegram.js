@@ -14,7 +14,7 @@ export function validateTelegramConfig(env) {
 
 export function getUploadTarget(file) {
   if (file.type.startsWith('image/')) {
-    return { endpoint: 'sendPhoto', field: 'photo' };
+    return { endpoint: 'sendDocument', field: 'document' };
   }
 
   if (file.type.startsWith('audio/')) {
